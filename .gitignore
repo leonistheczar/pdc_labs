@@ -1,0 +1,112 @@
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Java
+# ==========================================
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Java build directories
+bin/
+target/
+out/
+
+# ==========================================
+# IDE / Editor Files
+# ==========================================
+
+.vscode/
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+*.out
+
+# ==========================================
+# Project-Specific Generated Files
+# ==========================================
+
+# Python cache folders in labs
+**/__pycache__/
+
+# CORBA / Java generated binaries
+lab_rmi/bin/
+
+# ==========================================
+# Documentation & Submission Files
+# ==========================================
+
+# Word reports
+*.docx
+*.doc
+
+PDFs (uncomment if desired)
+*.pdf
+
+# ==========================================
+# Screenshots / Images
+# ==========================================
+
+labs shots/
+
+Optional: Ignore all screenshots everywhere
+*.png
+*.jpg
+*.jpeg
+
+# ==========================================
+# Misc
+# ==========================================
+
+*.bak
+*.swp
+*.swo
